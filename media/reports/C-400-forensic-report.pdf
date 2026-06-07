@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1376 >>
+stream
+BT
+/F1 10 Tf
+1 0 0 1 48 744 Tm
+(SOCIAL MEDIA EVIDENCE COLLECTOR - FORENSIC REPORT) Tj
+T* () Tj
+T* (CASE SUMMARY) Tj
+T* (case_number: C-400) Tj
+T* (title: Report Case) Tj
+T* (description:) Tj
+T* (category: other) Tj
+T* (priority: medium) Tj
+T* (status: open) Tj
+T* (created_at: 2026-06-01T10:07:49.613828+00:00) Tj
+T* (created_by_id: 1) Tj
+T* () Tj
+T* (EVIDENCE LIST) Tj
+T* (Evidence 1: Report Evidence \(document\)) Tj
+T* (  file: evidence.txt | size: 15 | mime: text/plain) Tj
+T* (  source: X | uploaded_by: 1 | at: 2026-06-01T10:07:49.619828+00:00) Tj
+T* (  hash sha256: 578ff69aef97b8673f127c926c5a9df2de117d3735c56c6a46e8aec341b8c060) Tj
+T* (  hash md5: 23c8a63214fb10b9b1c02f42fd7d2d85) Tj
+T* () Tj
+T* (HASH MANIFEST) Tj
+T* (1 | Report Evidence | sha256 |) Tj
+T* (578ff69aef97b8673f127c926c5a9df2de117d3735c56c6a46e8aec341b8c060) Tj
+T* (1 | Report Evidence | md5 | 23c8a63214fb10b9b1c02f42fd7d2d85) Tj
+T* () Tj
+T* (CHAIN OF CUSTODY) Tj
+T* (2026-06-01T10:07:49.613828+00:00 | case | case | created | user=1 | ip=) Tj
+T* (2026-06-01T10:07:49.645743+00:00 | evidence | 1 | upload | user=1 | ip=127.0.0.1) Tj
+T* () Tj
+T* (TIMELINE) Tj
+T* (2026-06-01T10:07:49.613828+00:00 | case_created | Case C-400 created | evidence=None |) Tj
+T* (user=1) Tj
+T* (2026-06-01T10:07:49.635587+00:00 | evidence_uploaded | Evidence uploaded: Report Evidence |) Tj
+T* (evidence=1 | user=1) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000001613 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1739
+%%EOF
